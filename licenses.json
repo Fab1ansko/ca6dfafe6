@@ -1,5 +1,5 @@
 {
-  "payload": "{\"v\":1,\"seq\":1797847326,\"issuedAt\":\"2026-12-21T10:02:06.588Z\",\"validUntil\":\"2026-12-24T10:02:06.588Z\",\"allowed\":[\"ysnb-k5vr\"]}",
+  "payload": "{\"v\":1,\"seq\":1797919326,\"issuedAt\":\"2026-12-22T06:02:06.813Z\",\"validUntil\":\"2026-12-25T06:02:06.813Z\",\"allowed\":[\"ysnb-k5vr\"]}",
   "kid": "k1",
-  "sig": "244IQSH61t1PcAqyrZ0Wq5HsBfy62AZmVf10GSX4XkBs59gq4tGSWXJ7EqRLOhtrhJCqoAdvzTYtsSoYkWFwBA=="
+  "sig": "ZfGFldzMT2UJs9PznkjOJo99rzRdcCgiiradNjh1lLR047FKFlGNO9CJyeRC6zr2slLplg+RuA/bhXimh8ZAAg=="
 }
